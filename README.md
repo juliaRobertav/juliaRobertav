@@ -2,7 +2,7 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=#4c007d_custom_gradient&height=120&section=header"/>
 -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=fff&size=35&center=true&vCenter=true&width=1000&lines=Hi+there!+My+name+is+Julia+Roberta;I'm+20+years+old;Just+a+beginner+looking+for+new+knowledge;Be+Welcome!+☆*:+..o(≧▽≦)o.｡+:*☆)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=fff&size=35&center=true&vCenter=true&width=1000&lines=Hi+there!+My+name+is+Julia+Roberta;I'm+21+years+old;Just+a+beginner+looking+for+new+knowledge;Be+Welcome!+☆*:+..o(≧▽≦)o.｡+:*☆)](https://git.io/typing-svg)
 
 <br>
 
@@ -20,7 +20,7 @@
 #### [Clique aqui para ver minhas estatísticas completas](https://profile-summary-for-github.com/user/juliaRobertav). 
 -->
 
-
+<!--
 <div align="center" width=500px>
  
 | STATS | LANGUAGES | STREAKS | 
@@ -28,7 +28,7 @@
 | ![JuliaRobertav GitHub stats](https://github-readme-stats.vercel.app/api?username=juliaRobertav&show_icons=true&theme=github_dark) | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliaRobertav&theme=github_dark" /> |  <img align="left" src="https://streak-stats.demolab.com?user=juliaRobertav&theme=transparent" /> | <img src="https://profile-summary-for-github.com/user/juliaRobertav" /> |
 
 </div>
-
+-->
 <br>
 
 <div align="center">
